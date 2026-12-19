@@ -41,3 +41,12 @@ no build/lint/CI, fork auto-sync). Do **not** modernize Lua 5.0 constructs.
 - `SavedVariablesPerCharacter: KLHTM_SavedVariables`.
 - `Bindings.xml` defines the `/ktm`-related keybindings.
 - No tests: verify in-game via `/reload`. `luac -p` is unreliable on 1.12 code.
+
+## Git policy
+
+Personal-use fork — no upstream pull requests. Never run `git commit`, `git push`,
+`git pull`, `git merge`, or `git rebase`; only read-only commands (`git diff`,
+`git status`, `git log`, `git show`). Upstream sync is handled by the CI
+`rothiss-sync.yml` (rebase + Discord alert on conflict); leave committing/pushing
+to the maintainer.
+
